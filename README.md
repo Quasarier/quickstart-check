@@ -1,5 +1,11 @@
 # quickstart-check
 
+[![Tests](https://github.com/Quasarier/quickstart-check/actions/workflows/test.yml/badge.svg)](https://github.com/Quasarier/quickstart-check/actions/workflows/test.yml)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-275D51)
+![Codex](https://img.shields.io/badge/Codex-output_checked-285D88)
+![Copilot](https://img.shields.io/badge/Copilot-skill_loaded-285D88)
+![MIT](https://img.shields.io/badge/license-MIT-5A4678)
+
 Find the first broken command in a Node.js README and test a proposed correction in a fresh copy. Includes a Codex skill and a standalone helper. Requires Node.js 22+ and npm. No dependencies to install.
 
 ## Try the missing build example
@@ -17,15 +23,30 @@ node scripts/check.mjs examples/missing-build --run-trusted --readme examples/mi
 | Original | Line 6, `npm start` | Cannot find dist.js |
 | Corrected | Line 6, `npm run build` | `npm start` prints `Demo ready` |
 
-## Install for Codex
+## Install
 
-Clone into your personal skills directory and start a fresh session.
+Run this from a project root with Git, Node.js 22+ and npm. It copies this skill into the project. Remove agent names you do not use. Review existing same-name folders before updating.
 
 ```sh
-git clone https://github.com/Quasarier/quickstart-check.git ~/.agents/skills/quickstart-check
+npx --yes skills@1.12.2 add Quasarier/agent-skills --skill quickstart-check --agent codex claude-code github-copilot opencode --copy -y
 ```
 
-Try “Use $quickstart-check to review the Getting Started section of this npm project. Show the first blocker and the smallest README edit that would fix it.”
+For manual installation, copy the whole skill folder into the parent directory below. Start a new session in the project.
+
+| Agent | Project directory | How to use |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | Type `$` and choose the skill. |
+| Claude Code | `.claude/skills/` | Enter `/quickstart-check` followed by the task. |
+| GitHub Copilot CLI | `.agents/skills/` | Check `copilot skill list` and request the skill by name. |
+| OpenCode | `.agents/skills/` | Ask the agent to load the skill by name. |
+
+## Demo
+
+From the skill directory, ask “Replay the trusted missing-build example and identify the first failing line.”
+
+**Sample result** · Line 6 runs npm start before dist.js exists.
+
+[View all six skills and compatibility details](https://github.com/Quasarier/agent-skills#compatibility)
 
 ## What gets checked
 
