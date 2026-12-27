@@ -1,6 +1,6 @@
 ---
 name: quickstart-check
-description: Check whether a Node.js project's npm README quickstart works for a new contributor. Trace the first broken setup step, propose a minimal documentation fix, and verify it from a fresh copy.
+description: Test a Node.js README quickstart with npm. Find the first failing setup command, identify missing prerequisites and verify a documentation fix in a fresh project copy.
 ---
 
 Read the README and identify the intended platform, prerequisites, working directory, success signal and one setup path. Check prose between code blocks for manual steps or alternative paths. Clarify ambiguous choices before replay.

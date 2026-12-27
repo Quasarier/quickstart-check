@@ -7,6 +7,8 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-demo_passed-267054)
 ![MIT](https://img.shields.io/badge/license-MIT-5A4678)
 
+Test a Node.js README quickstart with npm. Find the first failing setup command, identify missing prerequisites and verify a documentation fix in a fresh project copy. [View quickstart-check on skills.sh](https://skills.sh/quasarier/agent-skills/quickstart-check)
+
 Find the first broken command in a Node.js README and test a proposed correction in a fresh copy. Includes a Codex skill and a standalone helper. Requires Node.js 22+ and npm. No dependencies to install.
 
 ## Try the missing build example
