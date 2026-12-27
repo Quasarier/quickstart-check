@@ -1,0 +1,8 @@
+{
+  "name": "wrong-script",
+  "private": true,
+  "scripts": {
+    "test": "node index.js",
+    "demo": "node index.js"
+  }
+}

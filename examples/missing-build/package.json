@@ -1,0 +1,8 @@
+{
+  "name": "missing-build",
+  "private": true,
+  "scripts": {
+    "start": "node dist.js",
+    "build": "node build.js"
+  }
+}

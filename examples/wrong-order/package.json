@@ -1,0 +1,9 @@
+{
+  "name": "wrong-order",
+  "private": true,
+  "scripts": {
+    "start": "node dist.js",
+    "build": "node build.js",
+    "setup": "node setup.js"
+  }
+}
